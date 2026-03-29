@@ -1,0 +1,10 @@
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\bin\Debug\S1_JP.exe.config
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\bin\Debug\S1_JP.exe
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\bin\Debug\S1_JP.pdb
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\obj\Debug\S1_JP.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\obj\Debug\S1_JP.Form1.resources
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\obj\Debug\S1_JP.Properties.Resources.resources
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\obj\Debug\S1_JP.csproj.GenerateResource.cache
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\obj\Debug\S1_JP.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\obj\Debug\S1_JP.exe
+C:\Users\USUARIO\Desktop\tareas E.D\S1_JP\S1_JP\obj\Debug\S1_JP.pdb
